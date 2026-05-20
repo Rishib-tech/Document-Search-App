@@ -23,6 +23,7 @@
 ## 🚀 Live Demo
 
 **Demo Video**:
+https://github.com/Rishib-tech/Document-Search-App/blob/main/asset/doc_search_demo.mp4 
 
 ---
 
